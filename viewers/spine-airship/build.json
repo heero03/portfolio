@@ -1,5 +1,5 @@
 {
-  "version": "20261114-v2",
+  "version": "20261130",
   "resourceIds": [
     "airship"
   ],
@@ -10,9 +10,9 @@
       "sha256": "f3e5abb59bdff3d6fe799c890620ba23024472cafc6bc393c39a68b38d0b3cc8"
     },
     "data": {
-      "url": "Build/915edea65dd40511bdb3846f9c2332d4.data.unityweb",
-      "size": 20054824,
-      "sha256": "2e1796647b1b779aa03d1933bff240fd7ccb0c695de4419506454b69a7556173"
+      "url": "Build/b00969dae394687905964ecc0a6174fb.data.unityweb",
+      "size": 20060215,
+      "sha256": "151d684e4317ffd0a070a061f658fdded1daa156789b32a3d17e05cee5f34040"
     },
     "framework": {
       "url": "Build/b6415d881c3b684ee0a409a8daa11b0b.framework.js.unityweb",
