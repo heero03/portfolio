@@ -10,9 +10,9 @@
       "sha256": "f3e5abb59bdff3d6fe799c890620ba23024472cafc6bc393c39a68b38d0b3cc8"
     },
     "data": {
-      "url": "Build/b00969dae394687905964ecc0a6174fb.data.unityweb",
-      "size": 20060215,
-      "sha256": "151d684e4317ffd0a070a061f658fdded1daa156789b32a3d17e05cee5f34040"
+      "url": "Build/a1b7b8696585475e8ceca0309092499e.data.unityweb",
+      "size": 20060431,
+      "sha256": "d337ade67bcf6f714081ddcbdc684c84eb04f4d461ec0a7df5ccdcfc5e26fbc0"
     },
     "framework": {
       "url": "Build/b6415d881c3b684ee0a409a8daa11b0b.framework.js.unityweb",
